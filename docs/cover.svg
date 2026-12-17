@@ -1,0 +1,29 @@
+<svg width="1200" height="258" viewBox="0 0 1200 258" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="衡碳 · 区域能源平衡与碳排放分析"><defs><linearGradient id="bg"><stop stop-color="#0b4843"/><stop offset="1" stop-color="#25695b"/></linearGradient><linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".65" stop-color="white"/></linearGradient><mask id="clip"><rect width="1200" height="258" fill="url(#fade)"/></mask><clipPath id="round"><rect width="1200" height="258" rx="18"/></clipPath></defs><rect width="1200" height="258" rx="18" fill="url(#bg)"/><g clip-path="url(#round)"><g transform="translate(515 0)" mask="url(#clip)"><svg width="685" height="258" class="scenery" viewBox="0 0 480 182" preserveAspectRatio="none" aria-hidden="true">
+ <defs>
+   <linearGradient id="sky" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#286c5e" stop-opacity=".06"/><stop offset="1" stop-color="#77bd9c" stop-opacity=".52"/></linearGradient>
+   <linearGradient id="sundisc" x2="0" y2="1"><stop stop-color="#fff6bf"/><stop offset="1" stop-color="#f7d38e"/></linearGradient>
+   <linearGradient id="hill"><stop stop-color="#237567"/><stop offset="1" stop-color="#90c7a1"/></linearGradient>
+   <linearGradient id="front"><stop stop-color="#0b5049"/><stop offset="1" stop-color="#276f5a"/></linearGradient>
+ </defs>
+ <path d="M0 0h480v182H0z" fill="url(#sky)"/>
+ <g fill="none" stroke="#b5dbc2" opacity=".13"><circle cx="368" cy="86" r="58"/><circle cx="368" cy="86" r="89"/><circle cx="368" cy="86" r="122"/><circle cx="368" cy="86" r="158"/></g>
+ <circle cx="368" cy="86" r="36" fill="url(#sundisc)"/>
+ <path fill="#9ccfb5" opacity=".41" d="M70 147 147 119 183 112 244 88 270 96 301 90 344 101 375 93 412 98 480 69V182H70Z"/>
+ <path fill="url(#hill)" d="M0 154C94 143 151 97 211 111S286 130 372 106Q432 87 480 91V182H0Z"/>
+ <path fill="#4a9c7b" d="M174 155Q237 88 334 120T480 103V182H174Z"/>
+ <g transform="translate(209,97) scale(0.56)" fill="#d7ece0">
+ <path d="M-1 0h2l1.6 89h-5.2z"/><g transform="rotate(33)"><path transform="rotate(0)" d="M0 3Q-3 -13 -1 -19L0 -54Q3 -40 3 -15Z"/><path transform="rotate(120)" d="M0 3Q-3 -13 -1 -19L0 -54Q3 -40 3 -15Z"/><path transform="rotate(240)" d="M0 3Q-3 -13 -1 -19L0 -54Q3 -40 3 -15Z"/></g>
+ <circle r="3.1" fill="#eff8df"/><circle r="1.7" fill="#87b6a4"/></g><g transform="translate(418,73) scale(0.73)" fill="#d7ece0">
+ <path d="M-1 0h2l1.6 89h-5.2z"/><g transform="rotate(10)"><path transform="rotate(0)" d="M0 3Q-3 -13 -1 -19L0 -54Q3 -40 3 -15Z"/><path transform="rotate(120)" d="M0 3Q-3 -13 -1 -19L0 -54Q3 -40 3 -15Z"/><path transform="rotate(240)" d="M0 3Q-3 -13 -1 -19L0 -54Q3 -40 3 -15Z"/></g>
+ <circle r="3.1" fill="#eff8df"/><circle r="1.7" fill="#87b6a4"/></g><g transform="translate(291,67) scale(1.08)" fill="#d7ece0">
+ <path d="M-1 0h2l1.6 89h-5.2z"/><g transform="rotate(-17)"><path transform="rotate(0)" d="M0 3Q-3 -13 -1 -19L0 -54Q3 -40 3 -15Z"/><path transform="rotate(120)" d="M0 3Q-3 -13 -1 -19L0 -54Q3 -40 3 -15Z"/><path transform="rotate(240)" d="M0 3Q-3 -13 -1 -19L0 -54Q3 -40 3 -15Z"/></g>
+ <circle r="3.1" fill="#eff8df"/><circle r="1.7" fill="#87b6a4"/></g>
+ <path fill="#286f62" d="M0 170Q110 93 258 137T480 123V182H0Z"/>
+ <path fill="url(#front)" d="M84 182Q130 145 251 149T480 103V182Z"/>
+ <g fill="none" stroke="#8cc7a1" stroke-width="1.1" opacity=".4"><path d="M99 188Q190 150 480 111"/><path d="M120 188Q208 157 480 119"/><path d="M141 188Q226 164 480 127"/><path d="M162 188Q244 171 480 135"/><path d="M183 188Q262 178 480 143"/><path d="M204 188Q280 185 480 151"/><path d="M225 188Q298 192 480 159"/><path d="M246 188Q316 199 480 167"/><path d="M267 188Q334 206 480 175"/></g>
+ <g fill="none" stroke="#cde6cf" stroke-linecap="round" opacity=".85"><path d="M191 46q5 0 7 4 3-6 10-6M170 62q4 0 6 3 3-5 8-4M215 58q3-1 5 2 2-4 6-4"/></g></svg></g></g><g transform="translate(58,44)"><svg width="44" height="44" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect width="40" height="40" rx="12" fill="#106653"/>
+        <path d="M9 21L16 17V30L9 34Z" fill="#A9DFC5" transform="translate(0 -2)"/>
+        <path d="M18 14L25 10V26L18 30Z" fill="white"/>
+        <path d="M27 9L34 5V21L27 25Z" fill="#D4EA7A" transform="translate(-1 1)"/>
+      </svg></g><g font-family="PingFang SC, Noto Sans CJK SC, Microsoft Yahei, sans-serif"><text x="117" y="76" font-size="23" font-weight="bold" letter-spacing="3" fill="#d5ebb5">ENERGY BALANCE</text><text x="57" y="146" font-size="39" font-weight="bold" fill="white">区域能源平衡与碳排放分析</text><text x="60" y="201" font-size="20" letter-spacing="2" fill="#c1e2d5">实物量折标　 / 　供需核验　 / 　分品种核算</text></g></svg>

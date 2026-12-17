@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#104e49">
+<title>衡碳 · 能源平衡与碳排放分析</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="top">
+  <div class="wrap topbar">
+    <a href="#overview" class="brand" aria-label="衡碳首页">
+      <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect width="40" height="40" rx="12" fill="#106653"/>
+        <path d="M9 21L16 17V30L9 34Z" fill="#A9DFC5" transform="translate(0 -2)"/>
+        <path d="M18 14L25 10V26L18 30Z" fill="white"/>
+        <path d="M27 9L34 5V21L27 25Z" fill="#D4EA7A" transform="translate(-1 1)"/>
+      </svg>
+      <span>衡碳</span><small>Energy Balance</small>
+    </a>
+    <nav id="nav" aria-label="主导航"></nav>
+    <div class="top-actions">
+      <button data-act="settings" class="plain" title="核算参数" aria-label="核算参数"><i data-icon="sliders"></i><span>核算参数</span></button>
+      <button data-act="import" class="btn solid"><i data-icon="upload"></i>导入数据</button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main"><div class="loading">正在准备能源分析工作台…</div></main>
+<footer class="wrap"><span><i data-icon="shield"></i> 数据仅在本机处理</span><span>衡碳 · 能源平衡与碳排放分析</span></footer>
+<input type="file" id="files" accept=".csv,.xlsx,.json" hidden multiple>
+<dialog id="modal" aria-labelledby="modal-title"></dialog>
+<div id="tooltip" role="tooltip" hidden></div><div id="notice" aria-live="polite"></div>
+<div id="drag" hidden><span>松开以导入能源平衡表</span></div>
+<noscript>请允许浏览器运行 JavaScript 后重新打开。</noscript>
+<script src="assets/data.js"></script>
+<script src="assets/reader.js"></script>
+<script src="assets/engine.js"></script>
+<script src="assets/views.js"></script>
+<script src="assets/download.js"></script>
+<script src="assets/workspace.js"></script>
+<script src="assets/excel.js"></script>
+<script src="assets/pages.js"></script>
+<script src="assets/dialogs.js"></script>
+<script src="assets/app.js"></script>
+</body></html>
