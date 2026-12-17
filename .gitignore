@@ -48,8 +48,12 @@ checkpoints/
 *.ndjson
 *.json
 !/config.json
+!/frontend/package.json
+!/frontend/package-lock.json
+!/frontend/tsconfig.json
 *.html
 !/index.html
+!/frontend/index.html
 *.doc
 *.docx
 *.pdf
